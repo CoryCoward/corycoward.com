@@ -43,6 +43,8 @@ a { color: inherit; text-decoration: none; }
 
 .wordmark { display: flex; align-items: center; gap: 10px; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.11em; }
 .wordmark-mark { display: grid; place-items: center; width: 27px; height: 27px; border: 1px solid var(--cyan); color: var(--cyan); font-size: 0.95rem; }
+/* Decorative monogram lives in CSS so it is not part of the link's visible label (WCAG 2.5.3). */
+.wordmark-mark::before { content: "C"; }
 nav { display: flex; gap: 24px; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; }
 nav a { color: var(--muted); padding: 8px 0; border-bottom: 1px solid transparent; transition: color 180ms ease, border-color 180ms ease; }
 nav a:hover, nav a:focus-visible { color: var(--cyan); border-bottom-color: var(--pink); }

@@ -18,7 +18,7 @@ const { description, technologies, title, year } = project.data;
 			{technologies.map((technology) => <li>{technology}</li>)}
 		</ul>
 	</div>
-	<a class="project-link" href={`/projects/${project.id}/`} aria-label={`View ${title}`}>
+	<a class="project-link" href={`/projects/${project.id}/`} aria-label={`View project: ${title}`}>
 		<span>View project</span>
 		<span aria-hidden="true">&rarr;</span>
 	</a>
