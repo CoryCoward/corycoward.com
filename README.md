@@ -8,7 +8,7 @@ professional visual language with restrained retro-futurist accents.
 
 ## Development
 
-This project requires Node.js 22.12 or later. With `nvm` installed, run
+This project requires Node.js 26.13.1 or later. With `nvm` installed, run
 `nvm use` from the repository root to select the version recorded in `.nvmrc`.
 
 ```sh
