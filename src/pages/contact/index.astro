@@ -33,8 +33,9 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
                 method="POST"
                 action="/contact/success/"
                 aria-labelledby="contact-form-title"
-                data-netlify="true"
                 netlify-honeypot="bot-field"
+                data-netlify="true"
+                data-netlify-recaptcha="true"
             >
                 <p class="visually-hidden" aria-hidden="true">
                     <label>
@@ -63,6 +64,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
                     <textarea id="message" name="message" rows="7" required></textarea>
                 </div>
 
+                <div data-netlify-recaptcha="true"></div>
                 <button class="contact-submit" type="submit">
                     Send message <span aria-hidden="true">&rarr;</span>
                 </button>
